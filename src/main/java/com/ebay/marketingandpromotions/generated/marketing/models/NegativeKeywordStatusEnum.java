@@ -18,7 +18,7 @@ import com.microsoft.kiota.serialization.ValuedEnum;
 import java.util.Objects;
 
 /**
- * A field that defines the status of the negative keyword.
+ * A field that defines the status of the negative keyword.&lt;br&gt;&lt;br&gt;See &lt;a href=&quot;/develop/api/sell/marketing_api#sell-marketing_api-negative_keyword-getnegativekeyword.negativekeywordstatusenum&quot;&gt;NegativeKeywordStatusEnum&lt;/a&gt; for supported values.
  */
 @jakarta.annotation.Generated("com.microsoft.kiota")
 public enum NegativeKeywordStatusEnum implements ValuedEnum {
